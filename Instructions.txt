@@ -1,0 +1,77 @@
+This program allows you to download a YouTube video directly to your computer as a high-quality MP4 file.
+
+
+
+YouTube Downloader – Staff Instructions
+
+
+Important:
+
+The downloader will not work on the school network. You must use it on a home internet connection.
+
+
+
+### Before You Start
+
+
+
+- Copy the entire folder called “YouTube Downloader” to your laptop. 
+(Documents is usually easiest)
+ Make sure you copy the whole folder and everything inside it, not just the EXE file.
+
+
+
+### Downloading a Video
+
+1. Open the YouTube Downloader folder.
+
+2. Double-click `YTDownloader.exe` to launch the program.
+
+3. A small window will appear asking for a YouTube link.
+
+4. Go to YouTube and copy the video link from the address bar.
+
+5. Return to the downloader window and paste the link using `Ctrl + V`.
+
+6. Press Enter.
+
+7. Select your desired quality (or audio only mp3)
+
+8. Press Enter
+
+The program will locate the video and begin downloading it automatically.
+
+
+
+
+
+### Where the Video Is Saved
+All downloaded videos will appear in the “Downloaded Videos” folder inside the YouTube Downloader folder. You can move the video elsewhere once it has finished downloading.
+
+
+
+### Download Time
+Most videos take around 30 seconds to 2 minutes to download.
+
+The exact time depends mainly on the length of the video.
+
+Longer videos will naturally take longer to download.
+
+
+
+### Important Folder
+
+Inside the main folder you will see a folder called “Core.”
+
+This folder contains files the downloader needs in order to work.
+
+Please do not move, delete, or modify anything in this folder.
+
+
+---
+If the downloader stops working, make sure the entire YouTube Downloader folder is still together and has not been modified.
+
+
+
+
+
